@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class Manager {
 
-    // we can use here also, with out constrctor. --> field injection.
+    // we can use here also, with out constrctor. --> field injection. @Autowired
     @Qualifier("employee")
     private Employee employee;
 
